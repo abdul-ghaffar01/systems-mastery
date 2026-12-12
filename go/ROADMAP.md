@@ -1,6 +1,8 @@
 # 🐹 Go Roadmap: from basics to advanced
 
-## Phase 0: Basics
+## Phase 0: Basics (fast-track)
+- [ ] Lesson 01: [Diagnostic](00-basics/01-diagnostic): find the gaps
+- [ ] Lesson 02: [Slices, properly](00-basics/02-slices)
 - [ ] Toolchain: `go` command, modules, `go vet`, `gofmt`, `gopls`
 - [ ] Types, variables, constants, `iota`, zero values
 - [ ] Control flow, functions, multiple returns, variadics, closures

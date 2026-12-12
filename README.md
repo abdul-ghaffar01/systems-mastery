@@ -8,6 +8,13 @@ A long-term learning repo with three tracks, each going from the basics to advan
 | 🐹 **Go** | Write idiomatic, concurrent, production Go services | [go/ROADMAP.md](go/ROADMAP.md) |
 | 🌐 **Distributed Systems** | Learn the theory and practice in depth: models, consensus, replication, transactions, papers | [distributed-systems/ROADMAP.md](distributed-systems/ROADMAP.md) |
 
+## Learning order
+
+1. **Go**: fast-track the basics (diagnostic first, since Go is already familiar), then go deep on concurrency, services and internals.
+2. **Rust**: the basics through ownership, traits and error handling.
+3. **Distributed systems**: theory, models and papers.
+4. **Build it**: come back and implement what we learned in distributed systems (clocks, Raft, replicated KV, sharding…) in Go and Rust, reaching the advanced Rust phases along the way.
+
 ## How this repo works
 
 - Each track is split into numbered **phases** (`00-basics`, `01-...`), and each phase is split into **lessons**.
