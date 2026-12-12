@@ -1,0 +1,12 @@
+# Rust
+target/
+**/*.rs.bk
+# Go
+*.exe
+*.test
+*.out
+/go/bin/
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
